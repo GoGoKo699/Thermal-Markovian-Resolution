@@ -34,7 +34,7 @@ With a known inverse temperature and a normalized symmetrized spectrum supported
 ```math
 \log N_{\min}(\epsilon)
 \sim
-\frac{2}{\operatorname{arsinh}(\pi/(\beta B))}
+\frac{2}{\mathrm{arsinh}(\pi/(\beta B))}
 \log(1/\epsilon)\log\log(1/\epsilon).
 ```
 
