@@ -50,7 +50,7 @@ On the open calibration window, the residual $`r`$ is separated from the pole of
 
 ```math
 \Delta\eta(t)=\frac14\int_{|u|\ge T}K_\beta''(t-u)r(u)\,du,
-\qquad |t|<T.
+\qquad |t|\lt T.
 ```
 
 One can test against a smooth function supported strictly inside the window and cut off the kernel pole before moving the two derivatives onto it. The cutoff terms pair to zero because $`r`$ vanishes there. Exponential decay of the kernel away from the pole and the quadratic growth bound on $`r`$ justify removing the large-time cutoff. The Fourier multiplier formulation gives the same distribution and extends to atomic spectral measures.
@@ -65,7 +65,7 @@ For $`x>0`$, $`K_\beta''(x)>0`$. For any $`y>0`$,
 \end{aligned}
 ```
 
-The last inequality follows from $`K_\beta(y+s)\le e^{-as}K_\beta(y)`$. Apply these bounds on the two tails of the residual integral. For $`0\le u<T`$ this gives
+The last inequality follows from $`K_\beta(y+s)\le e^{-as}K_\beta(y)`$. Apply these bounds on the two tails of the residual integral. For $`0\le u\lt T`$ this gives
 
 ```math
 |\Delta\eta(u)|\le \gamma\left(1+\frac{2}{aT}\right)
@@ -108,7 +108,7 @@ Expand the positive kernel on $`x>0`$ as $`K_\beta(x)=(2/\beta)\sum_{p\ge0}e^{-\
 \end{aligned}
 ```
 
-This proves the bound for $`\tau<T`$. At $`\tau=T`$, rescale a fixed schedule into shorter horizons and let the scaling approach one. All integrated coefficients converge by spectral domination, using the bounded low-frequency and $`4/\omega^2`$ high-frequency estimates above. The bound is independent of the schedule and passes to the limit. The same integrability is visible in the time triangle, whose weight vanishes at the calibration boundary.
+This proves the bound for $`\tau\lt T`$. At $`\tau=T`$, rescale a fixed schedule into shorter horizons and let the scaling approach one. All integrated coefficients converge by spectral domination, using the bounded low-frequency and $`4/\omega^2`$ high-frequency estimates above. The bound is independent of the schedule and passes to the limit. The same integrability is visible in the time triangle, whose weight vanishes at the calibration boundary.
 
 ## A thermal frequency comb attains the scale
 
@@ -121,7 +121,7 @@ Take the positive-frequency symmetrized spectral measure
 
 The measure is admissible since the modes have positive frequencies and their inverse squared frequencies are summable. The coupled measure is $`J(d\omega)=\tanh(\beta\omega/2)\mu(d\omega)`$. The frequency weights are positive at the stipulated temperature. Poisson summation gives the real covariance $`R(t)=\gamma\sum_{m\in\mathbb Z}(-1)^m\delta(t-mT)`$. All nonzero images lie outside the open calibration window. At the endpoints the free exponent integrates them with a vanishing triangle weight. The free channel thus agrees with the thermal reference throughout $`[0,T]`$.
 
-For $`0\le u<T`$, the first response correction already reaches inside the window. The full correction is
+For $`0\le u\lt T`$, the first response correction already reaches inside the window. The full correction is
 
 ```math
 \Delta\eta(u)=\gamma\sum_{m\ge1}(-1)^{m+1}
