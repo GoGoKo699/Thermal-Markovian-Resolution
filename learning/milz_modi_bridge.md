@@ -14,7 +14,8 @@ The [30-milestone map](milestones.md) gives the complete learning structure. M01
 | The complete one-contact experiment | M01, M07, M11–M12 and M18, then M22–M23 |
 | Calibration and the universal operational bound | M15–M21 |
 | Matching contact scaling | M22–M24 and M28 |
-| Physical approximation and the scope of the result | M25–M30 |
+| Physical approximation | M25–M27 |
+| Finite-window ambiguity and synthesis | M16, M20 and M28–M30 |
 
 ## Selected educational source
 
@@ -239,7 +240,7 @@ J_\beta(d\omega)=\frac\gamma\pi
 \tanh\!\left(\frac{\beta\omega}{2}\right)d\omega.
 ```
 
-KMS supplies the second equality: it relates the positive and negative frequency weights, hence relates fluctuations to response. The proof also shows that any admitted static Gaussian component must vanish. It identifies the coupled spectral measure, not a unique microscopic mode realization. Finite-window calibration has explicit counterexamples to this uniqueness; approximate calibration is a separate problem.
+KMS supplies the second equality by relating the positive and negative frequency weights. The proof also shows that any admitted static Gaussian component must vanish. The same coupled spectral measure can have different microscopic realizations. Finite-window calibration has explicit counterexamples to spectral uniqueness.
 
 ### A finite response moment controls each contact
 
@@ -305,6 +306,12 @@ N=\left\lceil\frac{\delta}{c\gamma\beta}\right\rceil
 
 is sufficient. Thus as $`\gamma\beta\to0`$, the necessary and sufficient order is $`N=\Theta(1/(\gamma\beta))`$, with constants depending on the chosen target. At the fixed horizon, average contact spacing is of order $`\beta`$, or $`\hbar/(k_B T_{\rm bath})`$ with units restored. The range $`0\lt\delta\le c`$ is part of this guaranteed consequence; the theorem does not promise every target below one.
 
+### What an exact finite calibration window can predict
+
+The [finite-window theorem](../science/finite_window.md) uses the same operational distance to compare two compatible thermal baths, one calibrated at all times and the other only through $`T`$. They agree on the symmetrized covariance for all time differences inside the window. Their responses can differ because the KMS kernel also uses covariance at other lags. When the controlled experiment ends at $`\tau\le T`$, the bound decays as $`e^{-\pi(T-\tau)/\beta}`$ with the extra calibration duration.
+
+The one-contact histories in the worked example also occur on the probe alone if it starts in the positive $`Z`$ eigenstate and is rotated to $`|+\rangle`$ at the contact. For the [frequency-comb bath](../science/finite_window.md#a-thermal-frequency-comb-attains-the-scale), compare the two final transverse Bloch vectors and measure along their difference. This is the state-distinguishing instance of the same process tester. It attains the size of the ambiguity at $`\beta\le\tau=1/\gamma`$ and uses one contact. Milz–Modi supplies the language of testers and accessible output states. The covariance bound, thermal kernel estimate and frequency-comb construction are supplied here.
+
 ## Physical approximations and the meaning of the cutoff
 
 Exact calibration uses an ultraviolet limit. For a finite cutoff, set
@@ -365,4 +372,4 @@ The selected source supplies the operational foundations. The thermal contact la
 
 The project supplies the exact all-time calibrated thermal family, the complete fixed-contact operational bound, the matching witness with its all-temperature schedule choice, and the quantified cutoff approximation. Milz–Modi is not cited as proving those results.
 
-For the full scientific route, read [the model](../science/model.md), [spectral calibration](../science/calibration.md), [the operational proof](../science/operational_bound.md), [the witness](../science/witness.md), and [regularization](../science/regularization.md). The [interpretation](../science/interpretation.md) states the resulting contact threshold and its limits. The [verification guide](../verification/README.md) documents the existing independent oscillator and integral checks, and separates those finite checks from the analytical theorems.
+For the full scientific route, read [the model](../science/model.md), [spectral calibration](../science/calibration.md), [the operational proof](../science/operational_bound.md), [the witness](../science/witness.md), [regularization](../science/regularization.md) and [the finite-window theorem](../science/finite_window.md). The [interpretation](../science/interpretation.md) states the resulting contact threshold and its limits. The [verification guide](../verification/README.md) documents the oscillator, integral and comb phase checks and the finite settings they cover.

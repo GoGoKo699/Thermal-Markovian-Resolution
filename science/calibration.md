@@ -285,7 +285,7 @@ J_\lambda(d\omega)
 =\tanh\!\left(\frac{\beta\omega}{2}\right)\mu_\lambda(d\omega).
 ```
 
-This is another positive KMS-compatible coupled spectrum. It gives exact free calibration on $`[0,T_0]`$ without the all-time spectral identity. Thus finite-window calibration alone does not establish the universal controlled process above. Approximate calibration requires separate assumptions and is not covered by this proposition.
+This is another positive KMS-compatible coupled spectrum. It gives exact free calibration on $`[0,T_0]`$ without the all-time spectral identity. The [finite-window theorem](finite_window.md) quantifies the resulting ambiguity for controlled experiments at earlier horizons by bounding the unobserved covariance after applying the KMS response kernel. Calibration within measurement error is a separate problem.
 
 ## Attribution and further reading
 

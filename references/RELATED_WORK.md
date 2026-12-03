@@ -90,15 +90,21 @@ That interaction-strength bound and the present thermal-response bound have diff
 
 ## 8. Scope of the quantitative result
 
-The contribution developed here is the matched contact-temperature law after imposing exact all-time free calibration within the specified Gaussian/KMS class, together with an explicit witness and controlled cutoff approximation. The following distinctions are essential:
+The all-time result is a matched contact-temperature law within the specified Gaussian/KMS class, with an explicit witness and controlled cutoff approximation. The finite-window result bounds the operational ambiguity around that same thermal reference and gives an attaining example.
 
 - The qualitative failure of regression, the response phase, the process-tensor viewpoint, Gaussian stability, and boundary-moment contact accounting have the antecedents above.
 - The optimization is over protected-memory testers with preassigned contact times. Adaptive operations at those times are allowed; adaptive timing is not established.
-- Exact all-time calibration determines the spectral family under the admissibility assumptions in [calibration.md](../science/calibration.md). Finite-window calibration does not supply the same uniqueness statement.
+- Exact all-time calibration determines the spectral family under the admissibility assumptions in [calibration.md](../science/calibration.md). With exact finite-window calibration, the [finite-window theorem](../science/finite_window.md) gives a sharp operational estimate even though the spectrum is nonunique.
 - The finite-cutoff theorem constructs approximants retaining the limiting thermal discrepancy. It is not a minimax lower bound over all approximately calibrated finite baths.
 - No bound on control work, occupation, bath Hilbert-space dimension, or optimized mode count is part of the theorem.
 
 The spectral uniqueness proof uses the standard uniqueness of the Lévy–Khintchine triplet; an accessible statement is [Pitman's Probability Theory lecture 26, Theorem 1.6](https://www.stat.berkeley.edu/users/pitman/s205s03/levy.pdf). This mathematical input is separate from the operational law.
+
+### Time-domain thermal response and the finite-window estimate
+
+[Pottier and Mauger](https://arxiv.org/pdf/cond-mat/0004068), Eqs. (2.8) and (2.16), give the equilibrium time-domain relation expressing the dissipative response as a principal-value convolution of the symmetrized correlation with the thermal hyperbolic cosecant kernel. [Foini, Kurchan and Pappalardi](https://arxiv.org/html/2605.19450v1), Eqs. (32) and (33), use related exponentially localized thermal kernels for regularized and integrated correlators in hydrodynamic decay estimates. These works supply the time-domain localization mechanism.
+
+The finite-window theorem uses positivity and the observed free dephasing exponent to control the missing real covariance, then transports its KMS response error to the full tester output. Gaussian perturbation results such as Huang et al. start from errors in the bath correlations themselves. Here the relevant correlation error is inferred from the partial free data. The positive thermal frequency comb shows that the remaining uncertainty has the predicted scale. The theorem compares exact free calibration windows with the all-time reference at the same temperature. Discrete-time or noisy data require separate analysis.
 
 ### Source-comparison record
 

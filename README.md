@@ -17,6 +17,16 @@ Here $`\mathcal L_\gamma(\rho)=\gamma(Z\rho Z-\rho)`$, $`\beta`$ is inverse temp
 
 The qualitative distinction between a free semigroup and a process with memory, the response-phase mechanism, and Gaussian perturbation methods are [established ingredients](references/RELATED_WORK.md). The result here is the matched operational contact law for the calibrated thermal class. When $`\gamma\beta\ll1`$, obtaining any fixed discrepancy between zero and $`c`$ requires and permits order $`1/(\gamma\beta)`$ contacts.
 
+## What finite-window calibration fixes
+
+Matching the free semigroup through time $`T`$ leaves multiple compatible thermal spectra. For a controlled experiment ending at $`\tau\le T`$, the largest difference from the all-time-calibrated thermal reference at the same temperature and rate has order
+
+```math
+\gamma\beta\,e^{-\pi(T-\tau)/\beta},\qquad \tau=1/\gamma,\quad \beta\le\tau.
+```
+
+The upper bound is uniform over the number of contacts and the size of protected memory. An explicit thermal frequency comb attains the order with one contact. The [finite-window theorem](science/finite_window.md) separates the uncertainty due to the calibration window from the reference bath's discrepancy from Markov dephasing.
+
 ## Read the science
 
 Start with the [model and exact claims](science/model.md). The proof route follows calibration, the operational upper bound, the matching witness and physical regularization.
@@ -25,6 +35,7 @@ Start with the [model and exact claims](science/model.md). The proof route follo
 |---|---|
 | What is calibrated, and what can the tester do? | [Model, resources and main theorem](science/model.md) |
 | Why does all-time calibration fix the spectrum? | [Spectral uniqueness and the finite-window boundary](science/calibration.md) |
+| How much does a finite window leave uncertain? | [Operational bound and attaining frequency comb](science/finite_window.md) |
 | Why does the upper bound allow arbitrary protected memory? | [Gaussian influence and the complete operational bound](science/operational_bound.md) |
 | Which experiment reaches the contact scaling? | [Protected-reference witness](science/witness.md) |
 | How is the singular white model approached physically? | [Cutoff theorem and finite-mode approximation](science/regularization.md) |
@@ -38,7 +49,7 @@ The [LLM reading guide](llms.txt) maps questions to these scientific sources.
 
 The selected educational source is **Milz and Modi, *Quantum Stochastic Processes and Quantum non-Markovian Phenomena* (2021), arXiv version 2**. The [source bridge](learning/milz_modi_bridge.md) translates its operational framework into this thermal model and works through one complete contact experiment, including the final binary measurement.
 
-The [30-milestone map](learning/milestones.md) develops 14 background milestones and 16 milestones through the result. It connects the quantum-process foundations to the microscopic thermal calculation, then joins the universal upper bound, attaining witness and physical approximation. The map ends each phase with a synthesis of the full argument.
+The [30-milestone map](learning/milestones.md) develops 14 background milestones and 16 milestones through the result. It connects the quantum-process foundations to the microscopic thermal calculation, then joins the contact law, finite-window theorem and physical approximation. The map ends each phase with a synthesis of the full argument.
 
 ## Physical approximation
 
@@ -53,15 +64,16 @@ From the repository root, run:
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/check_witness.py
+python verification/check_finite_window.py
 ```
 
-The deterministic checks compare direct oscillator-matrix evolution with the Gaussian influence factor and compare frequency- and time-domain cutoff phase integrals. They check phase normalization, history ordering and approximation conventions. The analytical proofs establish the bounds uniformly in contact number, temperature and protected-memory size.
+The deterministic checks compare direct oscillator-matrix evolution with the Gaussian influence factor, check cutoff phase integrals in frequency and time, and compare the comb witness in its two representations. The analytical proofs give the uniform bounds.
 
 ## Scope
 
-Calibration is exact **for all times** in the limiting process. The spectrum changes with temperature to preserve the same target rate. The initial thermal state belongs to the free bath Hamiltonian; it is not a globally interacting Gibbs preparation. Contact times are preassigned and operations are instantaneous. Control work, bath preparation cost and optimal mode or occupation resources are uncharged.
+The reference is calibrated for all times in the limiting process. The finite-window theorem uses exact calibration at every point of its stated window. The calibrated spectrum changes with temperature to preserve the same target rate. The initial state is thermal for the free bath Hamiltonian and independent of the probe. Contact times are preassigned and operations are instantaneous. Control work, bath preparation cost and optimal mode or occupation resources are uncharged.
 
-The finite-cutoff consequence concerns approximants of the specified calibrated class. A finite-window or approximate experimental semigroup fit alone does not imply the same theorem. The precise distinctions and limiting order are part of the [model](science/model.md#5-resources-and-limiting-order).
+The finite-cutoff consequence concerns approximants of the specified spectra. Calibration at finitely many times or with measurement error requires a separate analysis. The [model](science/model.md#5-resources-and-limiting-order) specifies the limiting order.
 
 ## Purpose and contact
 

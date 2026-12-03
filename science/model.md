@@ -138,4 +138,4 @@ A temperature-dependent spectrum, free-bath product preparation and all-time cal
 
 ## Reading route
 
-Read [calibration](calibration.md) for the exact class and its finite-window boundary; [operational bound](operational_bound.md) for the Gaussian process and complete tester estimate; [witness](witness.md) for the matching construction; and [regularization](regularization.md) for the physical approximants. The [verification guide](../verification/README.md) describes finite calculations that check conventions and approximation formulas. The analytical proofs establish the general theorem.
+Read [calibration](calibration.md) for the exact class, [operational bound](operational_bound.md) for the Gaussian process and complete tester estimate, [witness](witness.md) for the matching construction, and [regularization](regularization.md) for the physical approximants. The [finite-window theorem](finite_window.md) compares the same all-time-calibrated reference to baths that reproduce its free channels only through a specified time. The [verification guide](../verification/README.md) describes finite calculations that check conventions and approximation formulas.

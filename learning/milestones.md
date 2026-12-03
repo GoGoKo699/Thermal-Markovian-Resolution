@@ -2,7 +2,7 @@
 
 The scientific question is how many interventions can reveal the memory of a thermal environment when every uncontrolled channel agrees exactly with a dephasing semigroup. The answer concerns a particular calibrated Gaussian thermal class, a stated family of experiments, and a controlled limit of physical approximations.
 
-The map has **14 background/preliminaries milestones, M01–M14**, followed by **16 narrative/innovation milestones, M15–M30**. The background allocation connects two bodies of knowledge that the argument needs together: quantum processes with interventions, and Gaussian thermal dephasing. The narrative then assembles spectral identification, an upper bound valid for every permitted tester, an attaining witness, and physical approximations. It follows the scientific dependencies rather than the order of a textbook or every technical lemma.
+The map has **14 background/preliminaries milestones, M01–M14**, followed by **16 narrative/innovation milestones, M15–M30**. The background brings together quantum processes with interventions and Gaussian thermal dephasing. The narrative assembles spectral identification, operational bounds, attaining witnesses and physical approximations. It follows the scientific dependencies of both calibration results.
 
 Within the background phase, individual states, channels, bath variables and operations become the complete operational problem at M14. Within the narrative phase, the calibrated response and its local effects become a resource law with an explicit realization and carefully delimited meaning at M28–M30. **M14 and M30 are the phase syntheses.** Specialist calculations remain in the linked proof pages; these targets organize global understanding rather than promise coverage of every detail.
 
@@ -202,7 +202,7 @@ Project pointers refer to the canonical scientific pages in this repository. The
 
 **Central question.** Why does the uniqueness statement require all times?
 
-**Understanding target.** Explain the perturbation that changes the cosine transform outside a chosen observation window while keeping the spectral measure positive and the free channel unchanged inside it. Distinguish this exact nonuniqueness result from a quantitative stability or minimax theorem for approximate calibration.
+**Understanding target.** Explain the perturbation that changes the cosine transform outside a chosen observation window while keeping the spectral measure positive and the free channel unchanged inside it. Identify why this permits several candidate spectra for the later controlled comparison.
 
 **Dependencies and story role.** M13 and M15. Fixes the evidential boundary before consequences of exact calibration are drawn.
 
@@ -354,32 +354,33 @@ Project pointers refer to the canonical scientific pages in this repository. The
 
 **Sources.** [Model §§3–5][model]; [interpretation, “A limit on every scheduled tester”][meaning].
 
-### M29 — Locate the contribution and its exact reach
+### M29 — Bound what a finite window leaves uncertain
 
-**Central question.** Which conclusion is established beyond known regression failure, and which stronger conclusions remain unsupported?
+**Central question.** How far can compatible thermal baths change a controlled experiment before the end of the calibrated window?
 
-**Understanding target.** Place the matched contact-temperature law alongside its inherited process framework, Gaussian stability methods and hidden-response mechanism. Distinguish the fixed calibrated process from an approximate-calibration minimax class; separate contact count from repetition cost, work and bandwidth; and distinguish the witness from a certification against every classical-memory explanation.
+**Understanding target.** Use covariance positivity to bound the part of the symmetric correlation outside the known window. Explain how the KMS kernel suppresses its effect at a shorter horizon, how the insertion bound promotes this to a comparison of complete experiments, and why a positive frequency comb attains the scale with one contact.
 
-**Dependencies and story role.** M10–M16 and M25–M28. Connects the complete result to its scientific setting and resource boundaries.
+**Dependencies and story role.** M12, M16–M20 and M28. Changes from all-time calibration to finite-window agreement after establishing the all-time reference and the operational comparison method.
 
-**Conceptual connection.** The strength of a uniform operational theorem comes from precise quantifiers, not from broadening its physical premises.
+**Conceptual connection.** Spectral nonuniqueness can coexist with exponentially small uncertainty for experiments that end inside the window.
 
-**Sources.** Milz–Modi [§VI.A.2, p.53][mm53] for the established channel/process distinction; [related work][related]; [model §§2–5][model]; [interpretation][meaning].
+**Sources.** [Finite-window theorem][window], [calibration nonuniqueness][cal] and [related work][related]. Milz–Modi [§VI.A.2, p.53][mm53] provides the channel/process distinction.
 
 ### M30 — Narrative synthesis: a calibrated thermal process under control
 
 **Central question.** How do all parts of the argument support one coherent physical conclusion?
 
-**Understanding target.** Connect all-time free calibration to a forced symmetrized spectrum, KMS to the surviving response, contacts to cross-interval phases, circuit insertions to a universal upper, protected histories to attainment, and cutoff control to physical approximants. State the resulting contact law together with the preparation, timing, horizon and calibration assumptions that make it true.
+**Understanding target.** Connect free calibration, KMS, cross-interval response, complete circuit bounds, witness measurements and physical approximants. State both the reference-to-Markov contact law and the finite-window-to-reference ambiguity law. Identify which preparation, timing and calibration assumptions belong to each comparison.
 
 **Dependencies and story role.** M15–M29, grounded in M14. Integrates the narrative into the project's whole scientific account.
 
 **Conceptual connection.** An exact dephasing semigroup can be the free-channel restriction of a controlled thermal process whose memory has a quantitatively resolvable contact scale.
 
-**Sources.** [Model][model]; [interpretation][meaning]; the [calibration][cal], [operational-bound][op], [witness][witness] and [regularization][reg] proofs. Milz–Modi [§V.D.6][mm46] and [§VI.A][mm49] provide the common operational language.
+**Sources.** [Model][model], [interpretation][meaning], [finite-window theorem][window] and the [calibration][cal], [operational-bound][op], [witness][witness] and [regularization][reg] proofs. Milz–Modi [§V.D.6][mm46] and [§VI.A][mm49] provide the common operational language.
 
 [model]: ../science/model.md
 [cal]: ../science/calibration.md
+[window]: ../science/finite_window.md
 [op]: ../science/operational_bound.md
 [witness]: ../science/witness.md
 [reg]: ../science/regularization.md
