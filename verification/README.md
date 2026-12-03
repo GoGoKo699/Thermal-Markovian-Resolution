@@ -4,15 +4,16 @@ The deterministic checks compare the influence-functional phase against independ
 
 ## Run
 
-Use Python 3.12 and install the two pinned dependencies:
+Use Python 3.12 and install the verification dependencies.
 
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/check_witness.py
 python verification/check_finite_window.py
+python verification/check_finite_shot_phase.py
 ```
 
-The reference environment is Python 3.12.14, NumPy 2.3.5, and SciPy 1.17.0. Both scripts use deterministic inputs and print JSON reports. A failed comparison exits nonzero. `check_witness.py` also treats numerical integration warnings as failures.
+The oscillator and comb checks use deterministic inputs and print JSON reports. Their reference environment was Python 3.12.14, NumPy 2.3.5, and SciPy 1.17.0. The finite-shot check uses mpmath 1.3.0. A failed comparison exits nonzero. `check_witness.py` also treats numerical integration warnings as failures.
 
 ## 1. Independent finite-oscillator evolution
 
@@ -90,6 +91,10 @@ The script keeps 100,000 terms in each representation. The omitted tails are bou
 
 The row with $`\tau=T`$ tests the calibration endpoint. The finite comb approaches exact free calibration as the cutoff grows. The theorem gives exact equality for the full comb including its infinite spectral tail.
 
+## 4. Bandlimited Ramsey benchmark
+
+`check_finite_shot_phase.py` reproduces the moment-matched finite positive spectra and phase gaps from the [finite-shot theorem](../science/finite_shot_phase.md). The parameters are $`\beta=1`$, $`B=2\pi`$, $`T=1`$, $`\tau=0.8`$, and contact $`c=0.4`$. The two normalized symmetrized spectra share weight $`1/2`$ at $`\pi/2`$. The phase follows from the KMS response, and the KL bound uses only the free binary Ramsey probabilities. The check evaluates bounds with 60-digit interval arithmetic and tests the estimator with high-precision, noiseless Ramsey means. The analytical KL bound applies over the entire time interval and the adaptive transcript bound follows from the KL chain rule.
+
 ## What the checks establish
 
-The checks test the numerical conventions and normalizations at the displayed parameters. The proofs supply the operational bounds, the limiting-process construction and the statements uniform in contact number and protected-memory dimension.
+The checks test the numerical conventions and normalizations at the displayed parameters. The proofs supply the operational bounds, the limiting-process construction and the statements uniform in contact number and protected-memory dimension. The finite-shot proof establishes the matching minimax rate in the separate bandlimited calibration model.

@@ -27,6 +27,19 @@ Matching the free semigroup through time $`T`$ leaves multiple compatible therma
 
 The upper bound is uniform over the number of contacts and the size of protected memory. An explicit thermal frequency comb attains the order with one contact. The [finite-window theorem](science/finite_window.md) separates the uncertainty due to the calibration window from the reference bath's discrepancy from Markov dephasing.
 
+## Predicting a one-contact phase from finite shots
+
+With a known inverse temperature and a normalized symmetrized spectrum supported in $`(0,B]`$, fresh free Ramsey trials up to time $`T`$ determine the one-contact KMS response phase to arbitrary accuracy. For fixed positive $`\beta,B,T`$ and a fixed interior contact, the minimax shot count for phase error $`\epsilon`$ at 75% confidence obeys
+
+```math
+\log N_{\min}(\epsilon)
+\sim
+\frac{2}{\operatorname{arsinh}(\pi/(\beta B))}
+\log(1/\epsilon)\log\log(1/\epsilon).
+```
+
+The [finite-shot theorem](science/finite_shot_phase.md) gives moment-matched positive oscillator spectra and a constructive estimator using the Ramsey likelihoods. [Thermal Fisher Time Resolution](https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution) develops the related short-time approximation strategy for an equilibrium autocorrelation and a Gibbs Fisher target.
+
 ## Read the science
 
 Start with the [model and exact claims](science/model.md). The proof route follows calibration, the operational upper bound, the matching witness and physical regularization.
@@ -36,6 +49,7 @@ Start with the [model and exact claims](science/model.md). The proof route follo
 | What is calibrated, and what can the tester do? | [Model, resources and main theorem](science/model.md) |
 | Why does all-time calibration fix the spectrum? | [Spectral uniqueness and the finite-window boundary](science/calibration.md) |
 | How much does a finite window leave uncertain? | [Operational bound and attaining frequency comb](science/finite_window.md) |
+| How many free shots predict a controlled phase? | [Finite-shot minimax law and benchmark](science/finite_shot_phase.md) |
 | Why does the upper bound allow arbitrary protected memory? | [Gaussian influence and the complete operational bound](science/operational_bound.md) |
 | Which experiment reaches the contact scaling? | [Protected-reference witness](science/witness.md) |
 | How is the singular white model approached physically? | [Cutoff theorem and finite-mode approximation](science/regularization.md) |
@@ -47,9 +61,11 @@ The [LLM reading guide](llms.txt) maps questions to these scientific sources.
 
 ## Learning route
 
-The selected educational source is **Milz and Modi, *Quantum Stochastic Processes and Quantum non-Markovian Phenomena* (2021), arXiv version 2**. The [source bridge](learning/milz_modi_bridge.md) translates its operational framework into this thermal model and works through one complete contact experiment, including the final binary measurement.
+The educational source for the contact law is **Milz and Modi, *Quantum Stochastic Processes and Quantum non-Markovian Phenomena* (2021), arXiv version 2**. The [source bridge](learning/milz_modi_bridge.md) translates its operational framework into this thermal model and works through one complete contact experiment, including the final binary measurement.
 
 The [30-milestone map](learning/milestones.md) develops 14 background milestones and 16 milestones through the result. It connects the quantum-process foundations to the microscopic thermal calculation, then joins the contact law, finite-window theorem and physical approximation. The map ends each phase with a synthesis of the full argument.
+
+The [finite-shot learning bridge](learning/finite_shot_phase_bridge.md) uses Chapters 3 and 8 of Lloyd N. Trefethen’s *Approximation Theory and Approximation Practice*, Extended Edition, for Chebyshev series and analytic approximation.
 
 ## Physical approximation
 
@@ -65,15 +81,16 @@ From the repository root, run:
 python -m pip install -r verification/requirements.txt
 python verification/check_witness.py
 python verification/check_finite_window.py
+python verification/check_finite_shot_phase.py
 ```
 
-The deterministic checks compare direct oscillator-matrix evolution with the Gaussian influence factor, check cutoff phase integrals in frequency and time, and compare the comb witness in its two representations. The analytical proofs give the uniform bounds.
+The deterministic checks compare direct oscillator-matrix evolution with the Gaussian influence factor, check cutoff phase integrals in frequency and time, compare the comb witness in its two representations, and reproduce the moment-matched finite-shot benchmark. The analytical proofs give the uniform bounds.
 
 ## Scope
 
 The reference is calibrated for all times in the limiting process. The finite-window theorem uses exact calibration at every point of its stated window. The calibrated spectrum changes with temperature to preserve the same target rate. The initial state is thermal for the free bath Hamiltonian and independent of the probe. Contact times are preassigned and operations are instantaneous. Control work, bath preparation cost and optimal mode or occupation resources are uncharged.
 
-The finite-cutoff consequence concerns approximants of the specified spectra. Calibration at finitely many times or with measurement error requires a separate analysis. The [model](science/model.md#5-resources-and-limiting-order) specifies the limiting order.
+The finite-cutoff consequence concerns approximants of the specified spectra. The finite-shot theorem treats free binary Ramsey measurements with fresh baths and a bandlimited symmetrized spectrum of known unit mass. The [model](science/model.md#5-resources-and-limiting-order) specifies the limiting order.
 
 ## Purpose and contact
 

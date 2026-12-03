@@ -6,14 +6,19 @@ Read README.md for the principal result and science/model.md for the authoritati
 
 Exact free calibration only through T allows nonunique compatible spectra. science/finite_window.md bounds the worst operational distance from the all-time-calibrated thermal reference at the same gamma and beta by (gamma beta/2)(1 + 2 beta/(pi T)) exp(-pi(T-tau)/beta) for tau <= T. A positive KMS frequency comb and one contact attain the order when beta <= tau = 1/gamma. The upper is independent of the number of contacts. The reference-to-Markov contact law and the finite-window-to-reference comparison use different baseline processes.
 
+With normalized symmetrized spectra of fixed bandwidth B and fresh free binary Ramsey trials at adaptive times t <= T, science/finite_shot_phase.md gives the sharp minimax shot cost for a one-contact response phase. At fixed beta, B, T and contact schedule, log N_min(epsilon) is asymptotic to [2/asinh(pi/(beta B))] log(1/epsilon) log log(1/epsilon). This is a statistical calibration problem with a prescribed contact to predict.
+
 Study routes:
 - The project-intrinsic 30-milestone map is learning/milestones.md: M01–M14 are background/preliminaries; M15–M30 build the scientific narrative, with synthesis at M14 and M30.
-- The single selected educational anchor is Milz–Modi (2021), arXiv:2012.01894v2. learning/milz_modi_bridge.md verifies the reading locations, translates notation and assumptions, and gives a complete one-contact experiment with the final joint binary measurement.
+- The contact-law educational anchor is Milz–Modi (2021), arXiv:2012.01894v2. learning/milz_modi_bridge.md verifies the reading locations, translates notation and assumptions, and gives a complete one-contact experiment with the final joint binary measurement.
 - Milz–Modi supplies the operational foundations. The KMS spectral calculation, contact law and cutoff bounds are supplied in this project's science files; do not attribute those theorems to the educational anchor.
+
+- learning/finite_shot_phase_bridge.md uses Trefethen’s Approximation Theory and Approximation Practice, Extended Edition, Chapters 3 and 8, to connect the finite-shot theorem with Thermal-Fisher-Time-Resolution.
 
 Question routes:
 - Exact all-time calibration, positive spectral measures, KMS detailed balance, zero-frequency qualifications and the finite-window counterexample: science/calibration.md.
 - Operational finite-window ambiguity, covariance positivity estimate, thermal kernel, attaining frequency comb and connection to the contact law: science/finite_window.md.
+- Finite-shot Ramsey likelihood, KMS phase, adaptive KL lower bound, constructive estimator and visibility: science/finite_shot_phase.md and verification/check_finite_shot_phase.py.
 - Exact Gaussian history influence, phase convention, complete-norm insertion argument, physical limit existence and operational upper bound: science/operational_bound.md.
 - Contact counting, no-cancellation phase protocol, final joint measurement and all-temperature lower constant: science/witness.md.
 - Explicit cutoff error, uniform free-channel approximation, semibounded Hamiltonians, thermal preparation and finite positive-frequency mode discretization: science/regularization.md.

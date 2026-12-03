@@ -1,0 +1,14 @@
+# Learning bridge for the finite-shot Ramsey phase
+
+The [finite-shot theorem](../science/finite_shot_phase.md) asks how many fresh free Ramsey trials suffice to predict the phase of a prescribed one-contact experiment. [Thermal Fisher Time Resolution](https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/main/science/finite-bandwidth.md) asks a related question about the normalized Gibbs Fisher information from binary equilibrium autocorrelation trials. The statistical observations and physical targets differ. Both analyses use polynomial approximation at a fixed bandwidth.
+
+Read Chapters 3 and 8 of Lloyd N. Trefethen, *Approximation Theory and Approximation Practice*, Extended Edition. [Chapter 3, “Chebyshev Polynomials and Series,” pp. 13–23](https://doi.org/10.1137/1.9781611975949.ch3). [Chapter 8, “Convergence for Analytic Functions,” pp. 55–62](https://doi.org/10.1137/1.9781611975949.ch8).
+
+## A short route through the proof
+
+1. **Move to squared frequency.** The KMS factor multiplies the one-contact response filter. The resulting kernel is even in frequency. Writing it as a function of $`x=\omega^2`$ puts its first thermal pole at $`x=-(\pi/\beta)^2`$. Mapping $`[0,B^2]`$ to $`[-1,1]`$ turns the pole location into the Bernstein ellipse parameter for geometric approximation.
+2. **Translate a polynomial to measurable times.** Estimate the Ramsey visibility, clip the estimate to the physical range and take its negative logarithm to recover the dephasing exponent. A second difference of the exponent yields a cosine transform with a known frequency weight. Approximate the target kernel divided by this weight in the short-step cosine coordinate, and expand the polynomial as a linear combination of available cosine modes. In the Fisher experiment, the binary mean directly supplies the autocorrelation.
+3. **Read the result in the two directions.** The estimator trades geometric approximation bias against the growing norm of its linear combination of Ramsey estimates. The converse uses a signed cosine mode to match many even moments, takes its positive and negative parts to make baths, then adds a common atom. The free likelihood difference is controlled by the Taylor remainder for cosine. The phase gap sees the pole of the KMS-weighted kernel.
+4. **Separate the resources in the two calibration questions.** The shot theorem charges fresh free trials and estimates a prescribed controlled phase. The [contact law](../science/model.md) charges interior interventions and begins with an exactly calibrated family. The [Milz–Modi bridge](milz_modi_bridge.md) supplies the process and intervention framework for that law.
+
+For a numerical exercise, reproduce the moment-matched pair and compare half its phase gap with the desired precision. Then apply the per-trial KL bound to find a shot budget below which the free data cannot resolve the two phases at that precision. [Verification guide](../verification/README.md).
