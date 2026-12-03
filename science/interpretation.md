@@ -46,7 +46,7 @@ The physical statement is constructive and precisely limited: the displayed fini
 
 ## Why calibration scope and preparation matter
 
-All-time equality identifies the symmetrized spectrum by Fourier uniqueness, and KMS fixes the response. A finite window does not identify the same spectrum: the [explicit perturbation](calibration.md) changes its cosine transform outside the measured window while preserving the free channel inside it. A finite number of observations is weaker still. Thus the theorem describes a mathematically specified calibration class, not a data-only certification rule.
+All-time equality identifies the symmetrized spectrum by Fourier uniqueness, and KMS fixes the response. An [explicit perturbation](calibration.md#exact-calibration-on-a-finite-window-is-not-unique) changes the cosine transform outside a finite calibration window while preserving the free channel inside it. The [finite-window theorem](finite_window.md) shows that compatible spectra nevertheless predict nearby controlled experiments at horizons inside that window. The worst ambiguity decays exponentially as the calibration boundary moves beyond the test horizon by several thermal times. A finite set of observed channel values leaves a different inference problem.
 
 The bath starts in equilibrium for its free Hamiltonian before the probe–bath evolution. A global interacting Gibbs preparation would change the initial correlations and the meaning of allowed probe preparations. It is a different problem. Similarly, varying temperature while keeping one experimental spectrum fixed generally changes the free decay; the present family retunes the spectrum to retain the same target rate.
 
