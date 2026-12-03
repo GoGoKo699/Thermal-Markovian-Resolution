@@ -4,7 +4,7 @@
 
 Fix `β,B,T>0` and `0<c<τ`, with `d=τ−c`. Normalize the **symmetrized** spectral measure `μ=coth(βω/2)J` to mass one on `(0,B]`. One shot is a free binary Ramsey trial at a time selected from `[0,T]` on a fresh bath. No controlled phase observations enter the estimator. Let `N_*(ε)` be the smallest shot budget giving additive phase error at most `ε` with probability at least 3/4 uniformly over the class. The same statement holds with circular error and at any fixed confidence greater than one half. Define
 ```math
-a=\pi/\beta,\qquad \rho=\exp[2\operatorname{asinh}(a/B)],\qquad L=\log(1/\varepsilon).
+a=\pi/\beta,\qquad \rho=\exp[2\mathrm{asinh}(a/B)],\qquad L=\log(1/\varepsilon).
 ```
 Then
 ```math
